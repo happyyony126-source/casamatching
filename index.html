@@ -1,14 +1,56 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasambahay Connect</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header>
+        <h1>Kasambahay Connect</h1>
+        <p>Your trusted platform for finding domestic help in the Philippines.</p>
+    </header>
+
+    <nav>
+        <button id="find-job-tab" class="active">Find a Job</button>
+        <button id="post-job-tab">Post a Job</button>
+    </nav>
+
+    <main>
+        <section id="find-job-section">
+            <h2>Find Your Next Opportunity</h2>
+            <div class="job-listing">
+                <h3>Housekeeper Needed</h3>
+                <p><strong>Location:</strong> Manila</p>
+                <p><strong>Salary:</strong> PHP 8,000/month</p>
+                <button>Apply Now</button>
+            </div>
+            <div class="job-listing">
+                <h3>Driver Needed</h3>
+                <p><strong>Location:</strong> Cebu</p>
+                <p><strong>Salary:</strong> PHP 10,000/month</p>
+                <button>Apply Now</button>
+            </div>
+        </section>
+
+        <section id="post-job-section" class="hidden">
+            <h2>Post a Job Opening</h2>
+            <form>
+                <input type="text" placeholder="Job Title">
+                <input type="text" placeholder="Location">
+                <input type="text" placeholder="Salary">
+                <textarea placeholder="Job Description"></textarea>
+                <button>Post Job</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Kasambahay Connect</p>
+    </footer>
+
+    <script src="main.js"></script>
 </body>
 </html>
